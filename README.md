@@ -21,8 +21,8 @@ This project is experimental and research-oriented, focusing on **comparing Info
 * **Simple demo:** A minimalist interface allowing interactive testing of the best-performing retrieval pipeline.
 
 ### **Optional / Stretch goals (time-permitting):**
-* **Agentic query rewriting:** Adding an agentic step to reformulate or expand colloquial/ambiguous student queries into formal legal terminology before retrieval.
-  
+* **Agentic query rewriting:** Adding an agentic step to reformulate or expand colloquial/ambiguous student queries into formal legal terminology before retrieval, to reduce vocabulary mismatch and improve retrieval accuracy (`Recall@k`).
+    
 ### **Out-of-scope:**
 * **Production deployment and scalability:** The project does not cover building scalable cloud infrastructure, user authentication systems, task queues, or production monitoring.
 * **Knowledge outside the regulations:** The system answers strictly based on the provided PJAIT legal acts—it does not handle queries regarding class schedules, faculty members, university news, or general world knowledge.
