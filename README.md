@@ -1,4 +1,4 @@
-# Documents anonymization (First draft) 
+# RAG system for answering students' questions about content of documents available on a university's website
 
 ## Code owners
 
