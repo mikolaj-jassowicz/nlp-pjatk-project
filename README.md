@@ -1,4 +1,4 @@
-# Documents anonymization (First draft) 
+# RAG system for answering students' questions about content of documents available on a university's website
 
 ## Code owners
 
@@ -6,8 +6,28 @@
 - Wiktor Wiliński s30308
 
 ## Main goal
+The main goal of the project is to build a RAG system to answer questions about documents such as Study Regulations, Tuition Fee Regulations, Student Benefits Regulations, Internship Regulations, and Thesis Defense Guidelines prevailing on Polish-Japanese Academy of Information Technology (PJAIT). This system can be useful for students to find information they look for in the documents quicker than for example in a situation when they would be searching for the information by themselves. Although there already exists a system that achieved the goal that we are trying to achieve, we chose this topic for educational purposes.
 
 ## Data
+### Source
+The data we will use to achieve the main goal are documents that are publicly available on PJAIT's website and that are written in Polish.
+
+### Purposes of use
+1. Serving as the knowledge base for answering users' questions.
+2. Creating a test set to evaluate and compare approaches, used in our project, of achieving the main goal.
+
+### Example of an input to the system and expected output
+**Student**:
+What does the diploma exam look like?
+
+**Answer**:
+The diploma exam (theoretical part) is an oral exam held before the Diploma Examination Committee. Its detailed format is set by the Committee chair [5.3, pt. 1–2].
+During the exam you receive three questions: two on your field of study and one on your specialization. They are based on the list of diploma exam topics published in advance by the faculty [5.3, pt. 3]. After receiving the questions, you get time to prepare and then answer each of them. Committee members may ask follow-up questions related to them [5.3, pt. 4].
+The Committee grades each answer and gives an overall exam grade according to the Study Regulations [5.3, pt. 5]. To complete your studies you need at least a satisfactory grade (3.0) [5.3, pt. 6]. If you fail or miss the exam without a valid excuse, the Dean sets a second and final date at your request [5.3, pt. 7]. After the exam, the Committee determines the final result of studies that appears on your diploma [5.3, pt. 8].
+Source - Thesis Defense Guidelines, section 5.3 "Exam procedure"
+
+> [!NOTE]
+> The questions and answers are also going to be in Polish, but the shown example bases on the data that can be found in a document that is on PJAIT's website.
 
 ## Clear Project Boundaries
 
