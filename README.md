@@ -6,7 +6,13 @@
 - Wiktor Wiliński s30308
 
 ## Main goal
-The main goal of the project is to build a RAG system to answer questions about documents such as Study Regulations, Tuition Fee Regulations, Student Benefits Regulations, Internship Regulations, and Thesis Defense Guidelines prevailing on Polish-Japanese Academy of Information Technology (PJAIT). This system can be useful for students to find information they look for in the documents quicker than for example in a situation when they would be searching for the information by themselves. Although there already exists a system that achieved the goal that we are trying to achieve, we chose this topic for educational purposes.
+The main goal of the project is to build a RAG system to answer questions about documents such as Study Regulations, Tuition Fee Regulations, Student Benefits Regulations, Internship Regulations, and Thesis Defense Guidelines prevailing on Polish-Japanese Academy of Information Technology (PJAIT). This system can be useful for students to find information they look for in the documents quicker than for example in a situation when they would be searching for the information by themselves. We will compare different information retrieval approaches to achieve this goal, such as BM25 algorithm, dense retrieval using 2-3 embedding models, and a hybrid approach with reranking.
+
+The problems we suspect that will occur while comparing the information retrieval approaches and that we will examine are:
+1. worsening of information retrieval quality because of the presence of Polish inflection in the documents that we will use,
+2. the use of colloquialisms in student's queries to the system.
+
+Although there already exists a system that achieved the goal that we are trying to achieve, we chose this topic for educational purposes.
 
 ## Data
 ### Source
@@ -27,7 +33,7 @@ The Committee grades each answer and gives an overall exam grade according to th
 Source - Thesis Defense Guidelines, section 5.3 "Exam procedure"
 
 > [!NOTE]
-> The questions and answers are also going to be in Polish, but the shown example bases on the data that can be found in a document that is on PJAIT's website.
+> The system operates on Polish documents and queries. The example above has been presented in English for documentation purposes.
 
 ## Clear Project Boundaries
 
