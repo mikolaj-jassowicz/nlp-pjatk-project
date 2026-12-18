@@ -27,7 +27,7 @@ The Committee grades each answer and gives an overall exam grade according to th
 Source - Thesis Defense Guidelines, section 5.3 "Exam procedure"
 
 > [!NOTE]
-> The questions and answers are also going to be in Polish, but the shown example bases on the data that can be found in a document that is on PJAIT's website.
+> The system operates on Polish documents and queries. The example above has been presented in English for documentation purposes.
 
 ## Clear Project Boundaries
 
